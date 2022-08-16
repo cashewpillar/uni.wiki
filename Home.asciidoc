@@ -4,4 +4,4 @@ https://stackoverflow.com/questions/8446218/how-to-see-an-html-page-on-github-as
 
 
 ### Submissions
-- [Prelim_Act2](https://htmlpreview.github.io/?https://github.com/Iionsroar/CCS_4307/blob/main/Prelim_Act2.html)
+- https://htmlpreview.github.io/?https://github.com/Iionsroar/CCS_4307/blob/main/Prelim_Act2.html[Prelim Act 2]
