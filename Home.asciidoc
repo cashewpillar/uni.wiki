@@ -16,3 +16,325 @@
 
 ### Demo HTML
 https://stackoverflow.com/questions/8446218/how-to-see-an-html-page-on-github-as-a-normal-rendered-html-page-to-see-preview
+
+### Updates Prelim 
+```css
+/* THEME VARIABLES */
+:root {
+    --green: #03C04A;
+    --red: #dc3545;
+    --blue: #6E79C2;
+    --orange: #E75615;
+}
+
+/* PRELIM ACT 4 */
+#title {
+    font-family: 'PT Serif', serif;
+}
+body#movie-act {
+    background-image: url('bg.jpg');
+}
+h2#title, #footer-source, .footer>a {
+    background-color: white;
+}
+#movie-act table {
+  border-right: 2px solid var(--orange);
+  border-left: 2px solid var(--orange);
+  border-collapse: collapse;
+}
+#movie-act table {
+    background-color: white;
+}
+#movie-act .navbar-brand {
+    transform: scale(1.7);
+    font-family: 'Shadows Into Light', cursive;
+}
+#movie-act .navbar-brand:hover {
+    color: #000 !important;
+}
+#movie-act .navbar-brand {
+    transition: all .3s ease;
+}
+#movie-act .navbar-brand:hover span span {
+    font-weight: bolder;    
+}
+#movie-act tr:hover td>h3 {
+    color: var(--orange) !important;
+    font-family: 'PT Serif', serif;
+}
+#movie-act tbody>tr:hover {
+    border-right: 4px solid black;
+}
+#movie-act tr:not(:first-child):hover img {
+    transform: scale(1.3);
+    // border-radius: 8px;
+    border-top: 5px solid var(--orange);
+    border-bottom: 5px solid var(--orange);
+}
+#movie-act tr:not(:first-child) img {
+    transition: all .3s;
+}
+#movie-act .text-success, .link-success {
+    color: var(--orange) !important;
+}
+#movie-act nav {
+    border-bottom: 2px solid;
+}
+#movie-act .footer {
+    border-top: 2px solid var(--orange);
+}
+.nav-item>a:not(.disabled):hover {
+    transform: scale(1.1);
+}
+
+/* PRELIM ACT 5 */
+body#form-act {
+    background-color: var(--blue);
+}
+#base {
+    width: 65%;
+}
+input.flex {
+    flex:1;
+    display:block;
+    min-width:0;
+}
+#form-act .navbar-brand {
+    font-family: 'Lora', serif;
+    transform: scale(1.1);
+}
+#form-act .navbar-brand:hover {
+    color: #000 !important;    
+}
+#form-act .navbar-brand {
+    transition: all .5s ease;
+}
+/* .border-radius-none {
+    border-radius: 0px;
+}
+.border-bottom-radius-none {
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+.border-top-radius-none {
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+} */
+```
+```html
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Favorite Movies</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-gH2yIJqKdNHPEq0n4Mqa/HGKIhSkIHeL5AyhkYV8i59U5AR6csBvApHHNl/vI1Bx" crossorigin="anonymous">
+    <!-- Bootstrap JavaScript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3rJD856KowSb7dwlZdYEkO39Gagi7vIsF0jrRAoQmDKKtQBHUuLZ9AsSv4jD4Xa" crossorigin="anonymous"></script>
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="Prelim_Act4.css">
+</head>
+<body id="movie-act">
+    <!-- <nav id="index" class="navbar navbar-expand-lg navbar-dark bg-dark"> -->
+    <nav id="index" class="navbar navbar-expand-lg bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand text-success" href="https://github.com/Iionsroar" target="_blank">
+                &emsp; Halloween <span><span>></span>:)</span> &emsp;
+                <!-- <img src="brand.png" alt="Brand" height="55" width="70"> -->
+            </a>
+            <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button> -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Tables</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" target="_blank" href="https://htmlpreview.github.io/?https://github.com/Iionsroar/CCS-4307/blob/main/Prelim_Act5.html">Forms</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled">Home</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container mt-4">
+        <h2 id="title" class="display-2 text-center">My <span class="text-success">Top 10</span> Favorite Movies</h2>
+        <table class="table table-hover">
+            <thead>
+                <tr>
+                    <th class="col-3">Poster</th>
+                    <th class="col-4">Title</th>
+                    <th class="col-5">Synopsis</th>
+                </tr>
+            </thead>
+            <tbody class="table-group-divider">
+                <tr>
+                    <td>
+                        <img class="image-fluid" 
+                            style="max-width:70%; height: auto" 
+                            src="https://m.media-amazon.com/images/M/MV5BYWZjMjk3ZTItODQ2ZC00NTY5LWE0ZDYtZTI3MjcwN2Q5NTVkXkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_.jpg" 
+                            alt="">
+                    </td>
+                    <td><h3 class="display-6 text-capitalize">parasite</h3></td>
+                    <td>
+                        <p class="lead"><strong>Greed and class discrimination</strong> threaten the newly formed <em>symbiotic relationship</em> 
+                            between the wealthy <strong>Park family</strong> and the destitute <strong>Kim clan</strong>.</p>
+                        <br><a href="#index" class="link-danger">Back to Top</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img class="image-fluid" 
+                            style="max-width:70%; height: auto" 
+                            src="https://m.media-amazon.com/images/M/MV5BYTdiOTIyZTQtNmQ1OS00NjZlLWIyMTgtYzk5Y2M3ZDVmMDk1XkEyXkFqcGdeQXVyMTAzMDg4NzU0._V1_FMjpg_UX1000_.jpg" 
+                            alt="">
+                    </td>
+                    <td><h3 class="display-6 text-capitalize">everything everywhere all at once</h3></td>
+                    <td>
+                        <p class="lead">An <strong>aging Chinese immigrant</strong> is swept up in an insane adventure, where she alone 
+                            can save the world by exploring other universes connecting with the lives she 
+                            could have led.</p>
+                        <br><a href="#index" class="link-danger">Back to Top</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img class="image-fluid" 
+                            style="max-width:70%; height: auto" 
+                            src="https://m.media-amazon.com/images/M/MV5BNGIzY2IzODQtNThmMi00ZDE4LWI5YzAtNzNlZTM1ZjYyYjUyXkEyXkFqcGdeQXVyODEzNjM5OTQ@._V1_.jpg" 
+                            alt="">
+                    </td>
+                    <td><h3 class="display-6 text-capitalize">princess mononoke</h3></td>
+                    <td>
+                        <p class="lead">On a journey to find the cure for a <mark>Tatarigami's curse</mark>, Ashitaka finds himself in 
+                            the middle of a war between the forest gods and Tatara, a mining colony. 
+                            In this quest he also meets San, the Mononoke Hime.</p>
+                        <br><a href="#index" class="link-danger">Back to Top</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img class="image-fluid" 
+                            style="max-width:70%; height: auto" 
+                            src="https://m.media-amazon.com/images/M/MV5BMTg1MTY2MjYzNV5BMl5BanBnXkFtZTgwMTc4NTMwNDI@._V1_.jpg" 
+                            alt="">
+                    </td>
+                    <td><h3 class="display-6 text-capitalize">black panther</h3></td>
+                    <td>
+                        <p class="lead"> <strong>T'Challa</strong>, heir to the hidden but advanced kingdom of Wakanda, must step forward to 
+                            lead his people into a new future and <strong>must confront a challenger from his country's 
+                            past</strong>.</p>
+                        <br><a href="#index" class="link-danger">Back to Top</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img class="image-fluid" 
+                            style="max-width:70%; height: auto" 
+                            src="https://m.media-amazon.com/images/M/MV5BMTAxNDYxMjg0MjNeQTJeQWpwZ15BbWU3MDcyNTk2OTM@._V1_FMjpg_UX1000_.jpg" 
+                            alt="">
+                    </td>
+                    <td><h3 class="display-6 text-capitalize">tangled</h3></td>
+                    <td>
+                        <p class="lead">The magically <mark>long-haired Rapunzel</mark> has spent her entire life in a tower, but now that 
+                            a runaway thief has stumbled upon her, she is about to discover the world for the 
+                            first time, and who she really is.</p>
+                        <br><a href="#index" class="link-danger">Back to Top</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img class="image-fluid" 
+                            style="max-width:70%; height: auto" 
+                            src="https://m.media-amazon.com/images/M/MV5BMjA5NDQyMjc2NF5BMl5BanBnXkFtZTcwMjg5ODcyMw@@._V1_.jpg" 
+                            alt="">
+                    </td>
+                    <td><h3 class="display-6 text-capitalize">how to train your dragon</h3></td>
+                    <td>
+                        <p class="lead">A <strong>hapless young Viking</strong> who aspires to hunt dragons becomes the unlikely friend of a 
+                            young dragon himself, and learns there may be more to the creatures than he assumed.</p>
+                        <br><a href="#index" class="link-danger">Back to Top</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img class="image-fluid" 
+                            style="max-width:70%; height: auto" 
+                            src="https://m.media-amazon.com/images/M/MV5BMjExMjkwNTQ0Nl5BMl5BanBnXkFtZTcwNTY0OTk1Mw@@._V1_.jpg" 
+                            alt="">
+                    </td>
+                    <td><h3 class="display-6 text-capitalize">inception</h3></td>
+                    <td>
+                        <p class="lead">A thief who steals corporate secrets through the use of <mark>dream-sharing technology</mark> is 
+                            given the inverse task of planting an idea into the mind of a C.E.O., but his tragic 
+                            past may doom the project and his team to disaster.</p>
+                        <br><a href="#index" class="link-danger">Back to Top</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img class="image-fluid" 
+                            style="max-width:70%; height: auto" 
+                            src="https://m.media-amazon.com/images/M/MV5BMDJhMGRjN2QtNDUxYy00NGM3LThjNGQtMmZiZTRhNjM4YzUxL2ltYWdlL2ltYWdlXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_.jpg" 
+                            alt="">
+                    </td>
+                    <td><h3 class="display-6 text-capitalize">Shrek 2</h3></td>
+                    <td>
+                        <p class="lead">Shrek and Fiona travel to the Kingdom of Far Far Away, where Fiona's parents are 
+                            King and Queen, to celebrate their marriage. When they arrive, <em>they find they are not 
+                            as welcome</em> as they thought they would be.</p>
+                        <br><a href="#index" class="link-danger">Back to Top</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img class="image-fluid" 
+                            style="max-width:70%; height: auto" 
+                            src="https://m.media-amazon.com/images/M/MV5BMzA2NDkwODAwM15BMl5BanBnXkFtZTgwODk5MTgzMTE@._V1_.jpg" 
+                            alt="">
+                    </td>
+                    <td><h3 class="display-6 text-capitalize">captain america: the winter soldier</h3></td>
+                    <td>
+                        <p class="lead">As Steve Rogers struggles to embrace his role in the modern world, he teams up with a 
+                            fellow Avenger and S.H.I.E.L.D agent, Black Widow, to battle a new threat from 
+                            history: an strong assassin known as <strong>the Winter Soldier</strong>.</p>
+                        <br><a href="#index" class="link-danger">Back to Top</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <img class="image-fluid" 
+                            style="max-width:70%; height: auto" 
+                            src="https://m.media-amazon.com/images/M/MV5BMGUwZjliMTAtNzAxZi00MWNiLWE2NzgtZGUxMGQxZjhhNDRiXkEyXkFqcGdeQXVyNjU1NzU3MzE@._V1_.jpg" 
+                            alt="">
+                    </td>
+                    <td><h3 class="display-6 text-capitalize">knives out</h3></td>
+                    <td>
+                        <p class="lead">A detective investigates the death of the patriarch of an eccentric, combative family.</p>
+                        <br><a href="#index" class="link-danger">Back to Top</a>
+                    </td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3">
+                        <p id="footer-source"><strong>background source:</strong> https://i.pinimg.com/originals/aa/46/2d/aa462daa39e2a2a7d23c60131c87bcec.jpg</p>
+                    </td>
+                </tr>
+            </tfoot>
+        </table>
+        <br><p class="footer lead text-center pt-5"><a href="#index" class="link-success">Back to Top</a></p>
+    </div>
+
+</body>
+</html>
+```
