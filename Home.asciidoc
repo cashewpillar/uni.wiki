@@ -10,6 +10,8 @@
 
 ### Tools
 - https://getbootstrap.com/docs/5.2/getting-started/introduction/[Bootstrap Docs]
+- https://github.com/therebelrobot/awesome-bootstrap#ui-kits[Awesome Bootstrap]
+- https://stackoverflow.com/questions/8446218/how-to-see-an-html-page-on-github-as-a-normal-rendered-html-page-to-see-preview[Demo HTML]
 
 ### Refs
 - https://github.com/PixelRocket-Shop/alpine-html-bootstrap
@@ -17,6 +19,3 @@
 
 ### Prelim
 - Tables, Lists, Images, Hyperlinks, Forms, CSS
-
-### Demo HTML
-https://stackoverflow.com/questions/8446218/how-to-see-an-html-page-on-github-as-a-normal-rendered-html-page-to-see-preview
