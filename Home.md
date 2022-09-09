@@ -5,6 +5,7 @@
 
 ## Requirement
 ![image](https://user-images.githubusercontent.com/65220389/189366097-cbf13012-3ddb-4669-8ea0-3851db297689.png)
+![image](https://user-images.githubusercontent.com/65220389/189379554-4e7f4408-0f9c-44ab-a28f-ed7bef84dee0.png)
 
 ## References
 - https://github.com/PixelRocket-Shop/alpine-html-bootstrap
