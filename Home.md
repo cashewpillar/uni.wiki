@@ -1,4 +1,4 @@
-### Tools
+## Tools
 - [Bootstrap Docs](https://getbootstrap.com/docs/5.2/getting-started/introduction/)
 - [Awesome Bootstrap](https://github.com/therebelrobot/awesome-bootstrap#ui-kits)
 - [Demo HTML](https://stackoverflow.com/questions/8446218/how-to-see-an-html-page-on-github-as-a-normal-rendered-html-page-to-see-preview)
@@ -6,8 +6,7 @@
 ## Requirement
 ![image](https://user-images.githubusercontent.com/65220389/189366097-cbf13012-3ddb-4669-8ea0-3851db297689.png)
 
-
-### Refs
+## References
 - https://github.com/PixelRocket-Shop/alpine-html-bootstrap
 - [Paid Themes](https://themes.getbootstrap.com/)
 - [Bootstarters Components](https://www.bootstarters.com/)
@@ -18,6 +17,5 @@
 - https://mdbootstrap.com/snippets/standard/mdb-lab/2867464#!
 ![image](https://user-images.githubusercontent.com/65220389/189365077-584e77aa-47ce-4b49-a5d9-aa3e70b7e024.png)
 
-
-### Prelim
+## Prelim
 - Tables, Lists, Images, Hyperlinks, Forms, CSS
