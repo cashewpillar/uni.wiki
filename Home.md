@@ -7,6 +7,15 @@
 - [Demo HTML](https://stackoverflow.com/questions/8446218/how-to-see-an-html-page-on-github-as-a-normal-rendered-html-page-to-see-preview)
 - [CSS Filter Generator](https://codepen.io/sosuke/pen/Pjoqqp), [read more](https://stackoverflow.com/questions/42966641/how-to-transform-black-into-any-given-color-using-only-css-filters/43960991#43960991)
 
+## PNGs/ Icons/ SVGs/ Minimal Backgrounds/ Illustrations
+- [humaaans](https://www.humaaans.com/)
+- [blush.design](https://blush.design/)
+- [thenounproject](https://thenounproject.com/)
+- [openclipart](https://openclipart.org/)
+- [freesvg](https://freesvg.org/)
+
+## Web Design Reads
+- https://www.aleksandrhovhannisyan.com/blog/blue-people-illustrations/
 
 ## References
 - https://github.com/PixelRocket-Shop/alpine-html-bootstrap
