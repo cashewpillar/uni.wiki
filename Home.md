@@ -6,6 +6,8 @@
 - [Awesome Bootstrap](https://github.com/therebelrobot/awesome-bootstrap#ui-kits)
 - [Demo HTML](https://stackoverflow.com/questions/8446218/how-to-see-an-html-page-on-github-as-a-normal-rendered-html-page-to-see-preview)
 - [CSS Filter Generator](https://codepen.io/sosuke/pen/Pjoqqp), [read more](https://stackoverflow.com/questions/42966641/how-to-transform-black-into-any-given-color-using-only-css-filters/43960991#43960991)
+- [MDBootstrap Mastersite](https://github.com/mdbootstrap)
+- [MDBootstrap Starter](https://mdbootstrap.com/freebies/)
 
 ## PNGs/ Icons/ SVGs/ Minimal Backgrounds/ Illustrations
 - [humaaans](https://www.humaaans.com/)
@@ -19,12 +21,10 @@
 
 ## References
 - https://github.com/PixelRocket-Shop/alpine-html-bootstrap
-- [MDBootstrap Mastersite](https://github.com/mdbootstrap)
 - [Paid Themes](https://themes.getbootstrap.com/)
 - [Khan Academy](https://www.khanacademy.org/)
 - [Healthline](https://www.healthline.com/)
 - [Bootstarters Components](https://www.bootstarters.com/)
-- [MDBootstrap Starter](https://mdbootstrap.com/freebies/)
 - [Bootswatch Themes](https://github.com/thomaspark/bootswatch)
 - Material Bootstrap Starters
     - https://mdbootstrap.com/snippets/standard/mdbootstrap/2515523
