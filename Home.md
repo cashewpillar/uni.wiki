@@ -7,6 +7,8 @@
 - https://github.com/PixelRocket-Shop/alpine-html-bootstrap
 - [MDBootstrap Mastersite](https://github.com/mdbootstrap)
 - [Paid Themes](https://themes.getbootstrap.com/)
+- [Khan Academy](https://www.khanacademy.org/)
+- [Healthline](https://www.healthline.com/)
 - [Bootstarters Components](https://www.bootstarters.com/)
 - [MDBootstrap Starter](https://mdbootstrap.com/freebies/)
 - [Bootswatch Themes](https://github.com/thomaspark/bootswatch)
