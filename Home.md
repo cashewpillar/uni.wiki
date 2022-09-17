@@ -3,6 +3,7 @@
 
 ## Vanilla Web Tools
 - [Bootstrap Docs](https://getbootstrap.com/docs/5.2/getting-started/introduction/)
+- [Bootstrap Example Heroes](https://getbootstrap.com/docs/5.0/examples/heroes/?)
 - [Awesome Bootstrap](https://github.com/therebelrobot/awesome-bootstrap#ui-kits)
 - [Demo HTML](https://stackoverflow.com/questions/8446218/how-to-see-an-html-page-on-github-as-a-normal-rendered-html-page-to-see-preview)
 - [CSS Filter Generator](https://codepen.io/sosuke/pen/Pjoqqp), [read more](https://stackoverflow.com/questions/42966641/how-to-transform-black-into-any-given-color-using-only-css-filters/43960991#43960991)
