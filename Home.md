@@ -1,6 +1,12 @@
 ## Prelim
 - Tables, Lists, Images, Hyperlinks, Forms, CSS
 
+## Ins
+- https://www.ecosia.org/search?q=horizontally%20scrolling%20website&addon=opensearch
+- https://qodeinteractive.com/magazine/horizontal-scrolling-websites/#kwok-yin-mak
+- https://qodeinteractive.com/magazine/horizontal-scrolling-websites/#home-societe
+- https://homesociete.ca/en/career/
+
 ## Vanilla Web Tools
 - [Bootstrap Docs](https://getbootstrap.com/docs/5.2/getting-started/introduction/)
 - [Bootstrap Example Heroes](https://getbootstrap.com/docs/5.0/examples/heroes/?)
