@@ -1,0 +1,13 @@
+- https://www.heroku.com/pricing
+- https://www.apple.com/iphone/
+- https://aws.amazon.com/pricing/?aws-products-pricing.sort-by=item.additionalFields.productNameLowercase&aws-products-pricing.sort-order=asc&awsf.Free%20Tier%20Type=*all&awsf.tech-category=*all
+- https://nextjs.org/conf
+- https://vercel.com/home
+- https://sherlock-project.github.io/
+- https://slack.com/pricing
+- https://www.celtisart.com/
+- https://superanius.com/collections/original-art
+- https://www.pikat.io/
+- http://www.beckyandjoes.com/
+- https://krystaki.carrd.co/
+- http://www.knightzhang.net/city-of-brass
