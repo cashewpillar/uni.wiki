@@ -33,15 +33,3 @@
     - https://mdbootstrap.com/snippets/standard/mdbootstrap/2515519
     - https://mdbootstrap.com/snippets/standard/mdb-lab/2867464#!
 
-## Galaxy Art
-![](https://images.unsplash.com/photo-1522124624696-7ea32eb9592c?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1yZWxhdGVkfDExfHx8ZW58MHx8fHw%3D&w=1000&q=80)
-![](https://images.hdqwalls.com/wallpapers/solar-system-minimalism-q1.jpg)
-![](https://i.imgur.com/0opJhdA.jpeg)
-![](https://wallpaperforu.com/wp-content/uploads/2020/08/space-wallpaper-20082314161436.jpg)
-![](https://stsci-opo.org/STScI-01EVSV3DS95ZHG9FQ4Q8HXNB58.png)
-![](https://images.indianexpress.com/2022/01/planet.jpg)
-![](https://w.wallha.com/ws/14/qyW6Rbvn.jpg)
-![](https://i.imgur.com/4xZgkI2.png)
-![](https://wallpapers.oceanofwallpapers.com/wallpapers/previews/wallpaper-e7xw6w-557538-Preview.webp)
-![](https://iphoneswallpapers.com/wp-content/uploads/2021/09/solar-system-minimalism.jpg)
-
