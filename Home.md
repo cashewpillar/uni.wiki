@@ -4,7 +4,7 @@
 - https://qodeinteractive.com/magazine/horizontal-scrolling-websites/#home-societe
 - https://homesociete.ca/en/career/
 
-## Vanilla Web Tools
+## Vanilla Web References
 - [Bootstrap Docs](https://getbootstrap.com/docs/5.2/getting-started/introduction/)
 - [MDBootstrap Mastersite](https://github.com/mdbootstrap)
 - [Bootstrap Example Heroes](https://getbootstrap.com/docs/5.0/examples/heroes/?)
@@ -12,6 +12,7 @@
 - [Awesome Bootstrap](https://github.com/therebelrobot/awesome-bootstrap#ui-kits)
 - [MDB Creative Components](https://mdbootstrap.com/docs/standard/extended/page-transitions/)
 
+## Vanilla Web Generators
 - [Demo HTML](https://stackoverflow.com/questions/8446218/how-to-see-an-html-page-on-github-as-a-normal-rendered-html-page-to-see-preview)
 - [CSS Filter Generator](https://codepen.io/sosuke/pen/Pjoqqp), [read more](https://stackoverflow.com/questions/42966641/how-to-transform-black-into-any-given-color-using-only-css-filters/43960991#43960991)
 - [MDB Fancy Border Radius Generator](https://mdbootstrap.com/docs/standard/tools/design/fancy-border-radius/)
