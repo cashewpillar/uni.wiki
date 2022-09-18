@@ -1,6 +1,3 @@
-## Prelim
-- Tables, Lists, Images, Hyperlinks, Forms, CSS
-
 ## Ins
 - https://www.ecosia.org/search?q=horizontally%20scrolling%20website&addon=opensearch
 - https://qodeinteractive.com/magazine/horizontal-scrolling-websites/#kwok-yin-mak
@@ -9,12 +6,17 @@
 
 ## Vanilla Web Tools
 - [Bootstrap Docs](https://getbootstrap.com/docs/5.2/getting-started/introduction/)
+- [MDBootstrap Mastersite](https://github.com/mdbootstrap)
 - [Bootstrap Example Heroes](https://getbootstrap.com/docs/5.0/examples/heroes/?)
+- [MDBootstrap Starter](https://mdbootstrap.com/freebies/)
 - [Awesome Bootstrap](https://github.com/therebelrobot/awesome-bootstrap#ui-kits)
+- [MDB Creative Components](https://mdbootstrap.com/docs/standard/extended/page-transitions/)
+
 - [Demo HTML](https://stackoverflow.com/questions/8446218/how-to-see-an-html-page-on-github-as-a-normal-rendered-html-page-to-see-preview)
 - [CSS Filter Generator](https://codepen.io/sosuke/pen/Pjoqqp), [read more](https://stackoverflow.com/questions/42966641/how-to-transform-black-into-any-given-color-using-only-css-filters/43960991#43960991)
-- [MDBootstrap Mastersite](https://github.com/mdbootstrap)
-- [MDBootstrap Starter](https://mdbootstrap.com/freebies/)
+- [MDB Fancy Border Radius Generator](https://mdbootstrap.com/docs/standard/tools/design/fancy-border-radius/)
+- [MDB Tools (generator stuff)](https://mdbootstrap.com/docs/standard/tools/)
+
 
 ## PNGs/ Icons/ SVGs/ Minimal Backgrounds/ Illustrations
 - [humaaans](https://www.humaaans.com/)
