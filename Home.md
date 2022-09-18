@@ -1,9 +1,3 @@
-## Ins
-- https://www.ecosia.org/search?q=horizontally%20scrolling%20website&addon=opensearch
-- https://qodeinteractive.com/magazine/horizontal-scrolling-websites/#kwok-yin-mak
-- https://qodeinteractive.com/magazine/horizontal-scrolling-websites/#home-societe
-- https://homesociete.ca/en/career/
-
 ## Vanilla Web References
 - [Bootstrap Docs](https://getbootstrap.com/docs/5.2/getting-started/introduction/)
 - [MDBootstrap Mastersite](https://github.com/mdbootstrap)
@@ -46,3 +40,7 @@
 ## Inspo
 - Ina Ch - Start Screen
 ![image](https://user-images.githubusercontent.com/65220389/190913290-32556e68-0c71-4a3d-9d8f-caa34116ae1f.png)
+- https://www.ecosia.org/search?q=horizontally%20scrolling%20website&addon=opensearch
+- https://qodeinteractive.com/magazine/horizontal-scrolling-websites/#kwok-yin-mak
+- https://qodeinteractive.com/magazine/horizontal-scrolling-websites/#home-societe
+- https://homesociete.ca/en/career/
