@@ -30,7 +30,7 @@
 ## Web Design Reads
 - https://www.aleksandrhovhannisyan.com/blog/blue-people-illustrations/
 
-## References
+## Frontend References
 - https://github.com/PixelRocket-Shop/alpine-html-bootstrap
 - [Paid Themes](https://themes.getbootstrap.com/)
 - [Khan Academy](https://www.khanacademy.org/)
@@ -42,3 +42,7 @@
     - https://mdbootstrap.com/snippets/standard/mdbootstrap/2515519
     - https://mdbootstrap.com/snippets/standard/mdb-lab/2867464#!
 
+
+## Inspo
+- Ina Ch - Start Screen
+![image](https://user-images.githubusercontent.com/65220389/190913290-32556e68-0c71-4a3d-9d8f-caa34116ae1f.png)
